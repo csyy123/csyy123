@@ -76,4 +76,4 @@
 ## 📫 Contact
 
 - GitHub: [@chensiyuan451-cloud](https://github.com/chensiyuan451-cloud)
-- Email: 2859820255@qq.com
+- 有意向欢迎通过 GitHub Issue 或招聘平台联系（本页不公开邮箱，避免被爬虫抓取）
