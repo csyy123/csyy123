@@ -22,7 +22,7 @@
 
 ## 🚀 Projects
 
-### 🤖 [quant-ai-teacher](https://github.com/chensiyuan451-cloud/quant-ai-teacher) — AI 量化投研助教
+### 🤖 [quant-ai-teacher](https://github.com/csyy123/quant-ai-teacher) — AI 量化投研助教
 > React 19 · TypeScript · Vite 6 · Gemini API · Firebase
 
 把「学量化概念」和「写聚宽策略」拆成**三个 AI 角色**协作：老师讲原理、工具人写代码、助教答疑，
@@ -35,7 +35,7 @@
 - Firebase Google 登录 + 匿名登录 + Firestore 实时同步
 - **本地缓存优先**架构，弱网可用；ErrorBoundary 兜底防白屏
 
-### 📈 [etf-quant](https://github.com/chensiyuan451-cloud/etf-quant) — ETF 量化轮动策略
+### 📈 [etf-quant](https://github.com/csyy123/etf-quant) — ETF 量化轮动策略
 > Python · 聚宽 JoinQuant · pandas / NumPy
 
 周频轮动 + 日频止损的 ETF 策略，三均线均衡价 + 量能放大的双因子打分模型。
@@ -49,7 +49,7 @@
 - 20 日均线破位止损（3% 缓冲，防日内插针误杀）
 - 真实交易成本建模，避免"回测很美、实盘亏钱"
 
-### 🏋️ [fitness-ai](https://github.com/chensiyuan451-cloud/fitness-ai) — 健身训练记录系统（主力项目）
+### 🏋️ [fitness-ai](https://github.com/csyy123/fitness-ai) — 健身训练记录系统（主力项目）
 > Python 3.12 · FastAPI · MySQL · Redis · Docker · 大模型 API
 
 记录训练的动作 / 组数 / 次数 / 重量，统计训练容量并生成排行榜，
@@ -75,5 +75,5 @@
 
 ## 📫 Contact
 
-- GitHub: [@chensiyuan451-cloud](https://github.com/chensiyuan451-cloud)
+- GitHub: [@csyy123](https://github.com/csyy123)
 - 有意向欢迎通过 GitHub Issue 或招聘平台联系（本页不公开邮箱，避免被爬虫抓取）
